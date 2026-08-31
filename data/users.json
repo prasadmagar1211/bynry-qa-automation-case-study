@@ -1,0 +1,18 @@
+{
+  "company1": {
+    "admin": {
+      "email": "admin@company1.com",
+      "password_env": "COMPANY1_ADMIN_PASSWORD"
+    },
+    "employee": {
+      "email": "employee@company1.com",
+      "password_env": "COMPANY1_EMPLOYEE_PASSWORD"
+    }
+  },
+  "company2": {
+    "employee": {
+      "email": "user@company2.com",
+      "password_env": "COMPANY2_EMPLOYEE_PASSWORD"
+    }
+  }
+}

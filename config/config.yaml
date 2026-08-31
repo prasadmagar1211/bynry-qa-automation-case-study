@@ -1,0 +1,18 @@
+environment: staging
+base_domain: workflowpro.com
+api_base_url: https://api.workflowpro.com
+default_timeout_ms: 15000
+tenants:
+  company1:
+    id: company1
+    web_url: https://company1.workflowpro.com
+  company2:
+    id: company2
+    web_url: https://company2.workflowpro.com
+browsers:
+  - chromium
+  - firefox
+  - webkit
+browserstack:
+  enabled: false
+  hub_url: https://hub-cloud.browserstack.com/wd/hub
