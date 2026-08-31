@@ -30,6 +30,11 @@ BrowserStack:
 Set `RUN_BROWSERSTACK=1`, `BROWSERSTACK_USERNAME`, and `BROWSERSTACK_ACCESS_KEY`.
 The sample uses a mobile web session. For a native iOS/Android app, use Appium capabilities and app identifiers instead.
 
+## Case Study Document
+
+Detailed case study response:
+View Case Study Document - https://docs.google.com/document/d/1Xs3llG2sK5AmPRrhc6Jb_jdhY40rKv8evBdM9WbDw68/edit?tab=t.0#heading=h.9835jupp2gm
+
 ## Required environment variables
 - COMPANY1_ADMIN_PASSWORD
 - COMPANY2_EMPLOYEE_PASSWORD
